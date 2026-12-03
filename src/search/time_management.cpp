@@ -6,6 +6,7 @@
 void Search::compute_time_limits(const SearchLimits& lims) {
   hard_limit_ms = -1;
   if (lims.movetime >= 0) {
+    // if lim ms is zero then it would stop the search inside of a depth of 1
     hard_limit_ms = static_cast<double>(
         std::max<int64_t>(1, lims.movetime - MOVE_OVERHEAD_MS));
   }

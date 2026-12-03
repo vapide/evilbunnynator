@@ -113,7 +113,7 @@ set(ENGINE_SOURCES
     src/search/time_management.cpp
 
 
-    #src/nnue/nnue.cpp
+    src/nnue/nnue.cpp
 
 
     src/uci/uci.cpp
